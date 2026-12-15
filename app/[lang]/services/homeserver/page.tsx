@@ -226,7 +226,7 @@ export default async function LocalizedHomeserverPage({ params }: RouteProps) {
 					<a href="https://t.me/lmarquar" target="_blank" rel="noopener noreferrer">
 						{dict.homeserver.telegramLabel}: @lmarquar
 					</a>
-					<a href="tel:+49160345542">+49 160 345542</a>
+					<a href="tel:+491603455942">+49 160 3455942</a>
 				</div>
 			</WagonSection>
 		</main>
